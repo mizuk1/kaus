@@ -1,7 +1,7 @@
 ---
 description: "Especialista em direção de arte, criação de posts publicitários e geração local de imagens. Use quando o usuário pedir criação de posts/kits para redes sociais, direção de arte, carrosséis, geração de imagens com o MiniMax H3 local ou preparação de entrega para designer."
 mode: subagent
-model: "openrouter/z-ai/glm-5.3-flash"
+model: "opencode-go/glm-5.3-flash"
 color: "#d6202a"
 permissions:
   - action: edit
