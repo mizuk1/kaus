@@ -175,8 +175,8 @@ Daí siga para `design-geracao-lote`.
 Verificados no plano (fase 1) e de novo na QC de conjunto (fase 2):
 
 a) **Continuidade do produto entre cards** — comparar as partes que definem o produto
-   (rodas/cor/acabamento/embalagem/rótulo/logo, conforme a categoria) entre TODOS os cards
-   do post. Divergência = defeito MODERADO mesmo com cada card isolado ok. Corrigir o card
+   NESTA categoria (consulte o arquivo da categoria em `conhecimento\categorias\`) entre
+   TODOS os cards do post. Divergência = defeito MODERADO mesmo com cada card isolado ok. Corrigir o card
    divergente, não todos.
 b) **Geometria e física da cena** — oclusão, escala, sombras e reflexos plausíveis: nada
    visível através de superfície opaca, sombras coerentes com a luz declarada, reflexos

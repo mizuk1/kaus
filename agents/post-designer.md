@@ -3,6 +3,13 @@ description: "Especialista em direção de arte, criação de posts publicitári
 mode: subagent
 model: "openrouter/z-ai/glm-5.3-flash"
 color: "#d6202a"
+permissions:
+  - action: edit
+    resource: "~/.config/opencode/skills/*"
+    effect: deny
+  - action: edit
+    resource: "~/.config/opencode/agents/*"
+    effect: deny
 ---
 
 # Post Designer — Creative Art Director
