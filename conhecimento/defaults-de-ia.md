@@ -16,6 +16,6 @@ aceita). Formato: data · confiança · evidência (1 linha).
 | Vestígio de consumo default de mesa (xícara, folhas) para qualquer público | Vestígio específico do consumidor e do contexto da ideia criativa |
 
 Ação no QC: confrontar card a card com esta lista; card com default não justificado no plano =
-trocar/regenerar. Registros: 09/12/2026 · confirmado (grade teal/facho quente e cena de
-catálogo observados em gerações t2i sem comando explícito; defaults de mesa surgem quando o
-vestígio não é listado no plano).
+trocar/regenerar. Registros: 09/12/2026 · evidência localizada: 1 campanha (gerações t2i de
+Dez2026 — grade teal/facho quente e cena de catálogo sem comando explícito; os demais resumos
+não registram ocorrência). Defaults de mesa surgem quando o vestígio não é listado no plano.

@@ -14,9 +14,9 @@ de entrada/saída, comportamento de upload/validate/submit/job). Comportamento d
 |---|---|---|---|
 | 1 | ComfyUI não está rodando | Background shell com a linha da seção Ambiente abaixo (`--port 8188`; não pede confirmação) | 08/12/2026 · 1 amostra |
 | 2 | `comfy launch` do comfy-cli nesta instalação | ❌ REFUTADO — falha com `ModuleNotFoundError: filelock` (usa o Python do sistema, ignora o `python_embeded`). Não insistir; usar a linha 1 | 08/12/2026 |
-| 3 | Colisão de nome no `input\` (edita a imagem ERRADA) | `upload_file` NÃO renomeia: `cloud_name` = nome do arquivo LOCAL — copie/renomeie o local p/ nome único c/ sufixo por execução, suba e CONFERA o `cloud_name`. Repetido c/ `overwrite:false` = ignora em silêncio (antigo FICA); `overwrite:true` sobrescreve | pré-08/12 · confirmado |
+| 3 | Colisão de nome no `input\` (edita a imagem ERRADA) | `upload_file` NÃO renomeia: `cloud_name` = nome do arquivo LOCAL — copie/renomeie o local p/ nome único c/ sufixo por execução, suba e CONFERA o `cloud_name`. Repetido c/ `overwrite:false` = ignora em silêncio (antigo FICA); `overwrite:true` sobrescreve | pré-08/12 · confirmado (2 amostras, 2 campanhas: falhas em Nov2026, colisão de nome observada em Dez2026) |
 | 4 | Erro por Code Mode | `validate_workflow` com erro: `errors:[{node_id, field, code, message, hint, suggestions, valid_options, value, bound}]` (`unknown_enum_value`, `below_min`). Submit rejeitado = `run_workflow` lança erro genérico SEM `prompt_id` — validar antes de rodar. `job("error")` em job saudável → `error: null` | 09/12/2026 |
-| 5 | Tamanho de saída do h3-edit (não há slot de aspecto) | Três nós de tamanho, funções distintas: `32.width`/`32.height` = área LATENTE (múltiplos de 32); `56.resize_type.megapixels` = resolução alvo em MP (modo padrão do esqueleto, ex. 9); `48.resize_type` = modo de ajuste FINAL — "megapixels" (padrão) ou "scale dimensions" p/ proporção EXATA (4:5 → 1792×2240; 3:4 → 1728×2304; sub-slots `48.resize_type.width`/`48.resize_type.height` só aparecem APÓS trocar o modo; crop "center") | 09/12/2026 · confirmado |
+| 5 | Tamanho de saída do h3-edit (não há slot de aspecto) | Três nós de tamanho, funções distintas: `32.width`/`32.height` = área LATENTE (múltiplos de 32); `56.resize_type.megapixels` = resolução alvo em MP (modo padrão do esqueleto, ex. 9); `48.resize_type` = modo de ajuste FINAL — "megapixels" (padrão) ou "scale dimensions" p/ proporção EXATA (4:5 → 1792×2240 ≈ 4 MP; 3:4 → 1728×2304; o candidato 4:5 a ~9 MP seria 2688×3360 — NÃO TESTADO; sub-slots `48.resize_type.width`/`48.resize_type.height` só aparecem APÓS trocar o modo; crop "center") | 09/12/2026 · confirmado (2 campanhas — Lancamento-X1-Dez2026 e TESTE-GENERALIZACAO-RONALDINHO; 1728×2304 sem evidência nos resumos) |
 
 ## Ambiente e caminhos (o ÚNICO lugar com caminhos de máquina)
 
@@ -41,6 +41,8 @@ as skills, os caminhos ficam neste arquivo.
   PNG "L" no tamanho EXATO da fonte, canal "red" no `LoadImageMask`; elipse folgada,
   `mask_grow 8, mask_blur 4, softness 16/96`.
 - Performance: fila serial, ~1 min/img em ~9 MP (modelo já carregado); 1 geração por vez.
+  h3-edit com folha única @4 MP (teste A/B/C, Lancamento-X1-Dez2026): folha dupla
+  cenário|produto ≈134 s · folha do produto + DNA textual ≈129 s.
 
 ## Pendências abertas
 

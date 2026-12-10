@@ -33,8 +33,9 @@ qualquer um que for mantido (a ideia criativa é a única justificativa aceita).
 
 **Vestígio de contexto de consumo (obrigatório + teste dos 3 segundos):** a ideia criativa
 TEM que aparecer na imagem em pelo menos um vestígio concreto — objeto, material,
-**estrutura característica do lugar**, marca de uso (ex.: etiqueta dobrada, copo com marca
-de café, capa de chuva no banco, alambrado de várzea) — **listado no plano** (tabela
+**estrutura característica do lugar**, marca de uso: vestígio específico do consumidor e da
+ideia criativa, nunca um default listado em `defaults-de-ia.md`, sem marcas de terceiros —
+**listado no plano** (tabela
 card × vestígio). Teste dos 3 segundos: **sem ler o plano, alguém do público-alvo
 reconheceria o contexto da ideia criativa nesta imagem?** Marca sutil não vale: o
 vestígio tem que ser identificável à primeira vista. Registre no plano QUAL elemento
@@ -55,7 +56,10 @@ entrou na imagem.
    sobre buscas; o agente só pesquisa para completar o que faltar.
 
 Critérios de aceitação de cada imagem: sem texto, sem marcas alheias, sem rostos
-identificáveis, sem produto concorrente em destaque, resolução usável. Salve em
+identificáveis, sem produto concorrente em destaque, resolução usável. Ref de cenário com
+texto/placa identificável é aceita SE o texto for coberto/reparado localmente ANTES do
+upload — registre o reparo no PLANO-VISUAL e confira no resultado que nenhum resíduo de
+texto foi herdado (técnica de cobertura por categoria: `conhecimento\categorias\`). Salve em
 `_mockups-<marca>\assets\refs\cenario\` com nomes descritivos e registre a URL de origem
 de cada uma no PLANO-VISUAL.
 
@@ -86,7 +90,7 @@ O produto não pode ser inventado pela IA (regra 9 da mestre):
    cabeça; sem logo oficial, a logo não entra na geração (vai para o Photoshop).
 6. **Ficha do produto no PLANO-VISUAL (antes de gerar)**: acabamento por material,
    cor das partes, proporção **e "elementos que NÃO fazem parte do produto (adereços da
-   cena)"** — corrente de campanha, bola, capacete, embalagem: item de styling criativo
+   cena)"** — objetos de styling da campanha, embalagem: item de styling criativo
    constaria aí, NUNCA na ficha do produto; o prompt o trata como adereço opcional
    declarado, e o QC de continuidade não o exige em todos os cards.
 
@@ -144,8 +148,8 @@ conteúdo delas aqui). Regras de conteúdo:
 - câmera: altura/ponto de vista e lente (normal, grande-angular, tele) coerentes com a ref;
 - luz do TIPO observado na ref (direção/dureza/cor) — NUNCA o rótulo genérico ("golden hour");
 - um detalhe de contexto de consumo (objeto, material, vestígio de uso) compatível com o
-  público (ex.: xícara com marca de café, folhas caídas, etiqueta dobrada, cadeira fora de
-  linha);
+  público — vestígio específico do consumidor e da ideia criativa, nunca um default listado
+  em `defaults-de-ia.md`, sem marcas de terceiros;
 - textura/grão fotográfico sutil;
 - ≥1 imperfeição natural plausível (cena viva, não render de catálogo).
 

@@ -11,10 +11,10 @@ final no Photoshop — texto é sempre trabalho humano. Responda ao usuário em 
 **MOCKUPS PROIBIDOS**: não criar mockup/preview/render/HTML de apresentação — o fluxo termina
 nas imagens dos cards + QC + guia.
 
-## As 10 regras imutáveis
+## Regras imutáveis
 
 1. **PRODUTO EM PRIMEIRO LUGAR** — ≥ metade dos cards de um post de produto mostram o produto
-   (exterior, interior ou o detalhe que o MARCA). Anti-padrão: fundos abstratos + placeholders.
+   (produto inteiro, em uso, ou o detalhe que o MARCA). Anti-padrão: fundos abstratos + placeholders.
 2. **FUNDO = MUNDO DO CONSUMIDOR** — ideia criativa + moodboard de cenário ANTES de promptar;
    o fundo nasce do conceito (nunca de tabela de segmento ou clichê de IA). Método:
    `design-direcao-arte` (etapas 2–4).
@@ -57,9 +57,10 @@ partes, deformação — o erro clássico é invisível em full view. Confrontar
 PRESERVAR
 posição/tamanho do elemento → inpaint com máscara; REMOVER elemento → full-frame; multi-ref
 full-frame INFLA o elemento ~2× (nunca para tamanho); nem inpaint nem full-frame resolvendo →
-ENTREGAR sem o elemento (Photoshop). Receitas e tabela
-viva sintoma→ação: `design-geracao-lote` (seções QC/Correção) e
-`conhecimento\CONHECIMENTO-COMFYUI.md`.
+ENTREGAR sem o elemento (Photoshop). Receitas:
+`design-geracao-lote` (seções QC/Correção). Tabela viva sintoma→ação:
+`conhecimento\comportamento-h3.md` (comportamento do MODELO) e
+`conhecimento\CONHECIMENTO-COMFYUI.md` (ferramentas).
 
 ## Fluxo de um trabalho
 

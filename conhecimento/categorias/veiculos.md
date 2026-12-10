@@ -20,11 +20,13 @@ press limpa e aceita na geração.
 ## Prompts que funcionaram
 
 - **Mão de direção do país-alvo:** Brasil = "left-hand drive, steering wheel on the left side";
-  TODOS os interiores do mesmo produto consistentes entre si. · 09/12/2026 · confirmado.
+  TODOS os interiores do mesmo produto consistentes entre si. · 09/12/2026 · confirmado
+  (3 campanhas: Nov2026, Dez2026, Lancamento-X1-Dez2026).
 - **Portas fechadas por padrão** ("all doors closed") — dobradiças/lados ambíguos; se
   essencial, especificar qual porta e onde está a dobradiça. · 09/12/2026 · 1 amostra.
 - **Placa em branco:** "empty blank white license plate" + carroceria "completely plain
-  smooth, no lettering, no badges". · 09/12/2026 · confirmado.
+  smooth, no lettering, no badges". · 09/12/2026 · confirmado (3 campanhas: Nov2026,
+  Dez2026, Lancamento-X1-Dez2026).
 
 ## Falhas conhecidas e ação
 
@@ -57,7 +59,8 @@ press limpa e aceita na geração.
 - **wheelsage (foto de imprensa de veículos):** URL direta do original em
   `s3.wheelsage.org/picture/...` dá 403 quando carrega o sufixo `_` + 16 hex (variante
   processada) — REMOVER o sufixo; thumb → original: trocar `/format/picture/picture-thumb-medium/`
-  por `/picture/` e `.avif` por `.jpeg`. · 08/12/2026 · confirmado.
+  por `/picture/` e `.avif` por `.jpeg`. · 08/12/2026 · confirmado (1 campanha — Dez2026,
+  3 produtos: Toro, Creta, Nivus).
 - **Listagem de galeria wheelsage:** SSR só em `/category/...` e rotas folha — usar o BROWSER
   do OpenCode (scroll + extrair `a[href*="/pictures/"]` + `img.currentSrc`) quando o urllib
   pegar só o shell SPA. · 09/12/2026 · 1 amostra.

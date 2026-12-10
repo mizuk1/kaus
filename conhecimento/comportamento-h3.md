@@ -33,10 +33,13 @@ outra campanha; promover ao confirmar) · evidência (1 linha).
   (full-frame sem grade, produto fiel, DNA da ref de cenário aplicado, proporção controlável);
   DNA textual = reserva quando a ref de cenário não é utilizável. Multi-ref 2-img só p/
   fidelidade EXATA à cena — herda placa/texto da foto-fonte, copia o enquadramento e o
-  aspecto segue a `<Picture 1>`. · 09/12/2026 · confirmado (5 amostras).
+  aspecto segue a `<Picture 1>`. · 09/12/2026 · confirmado (2 campanhas: Lancamento-X1-
+  Dez2026 — 5 amostras, teste A/B/C + refação v2 — e TESTE-GENERALIZACAO-RONALDINHO,
+  generalização p/ calçado).
 - **Full-frame multi-ref INFLA o elemento de marca ~2×** mesmo com instrução de tamanho
   explícita: o modelo ancora o TAMANHO do elemento na referência e ignora a instrução. Nunca
-  usar p/ preservar tamanho/posição. · 08/12/2026 · confirmado.
+  usar p/ preservar tamanho/posição. · 08/12/2026 · confirmado (2 amostras, 1 campanha —
+  Nov2026: ffix-01 e ffix-01-v2, seeds e refs distintas).
 - **Parte do produto ausente na ref é "completada" com a versão mais popular do modelo**:
   a ficha declara a parte E o prompt a descreve mesmo fora do quadro ("never a …"); o QC
   confere a borda. · 09/12/2026 · 1 amostra — evidência: sola branca lisa inventada.
@@ -45,7 +48,8 @@ outra campanha; promover ao confirmar) · evidência (1 linha).
   da face oposta. · 09/12/2026 · 1 amostra — resolveu em 1 retry.
 - **Ref de cenário com placa/texto identificável é herdado pelo resultado**: detectar e
   cobrir (ou recortar/descartar a ref) ANTES de usar. Técnica específica de cobertura fica
-  no arquivo da categoria. · 09/12/2026 · confirmado.
+  no arquivo da categoria. · 09/12/2026 · 1 amostra, 1 campanha (Lancamento-X1-Dez2026 —
+  placa coberta em folha de press; técnica em `categorias\veiculos.md`).
 
 ## Texto, glifos e microdetalhes
 
@@ -56,4 +60,5 @@ outra campanha; promover ao confirmar) · evidência (1 linha).
 - **Microtexto garbled persiste em zonas de microdetalhe** mesmo com "no readable text"
   (pequenos adesivos/selos, grafismos de superfície): não bloqueia quando invisível no
   tamanho de entrega (1080×1350) ou cai em zona coberta por tipografia — registrar ressalva
-  no guia; retry só se cair em zona visível do produto. · 09/12/2026 · confirmado (2 produtos).
+  no guia; retry só se cair em zona visível do produto. · 09/12/2026 · confirmado (2
+  produtos, 2 campanhas: X1 — Lancamento-X1-Dez2026; R10 — TESTE-GENERALIZACAO-RONALDINHO).

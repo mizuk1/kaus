@@ -38,7 +38,7 @@ Todo o fluxo em **UM programa `execute`**: `tools["comfy-mcp"].<tool>(...)`, `aw
 completos ficam dentro do runtime. MCP direta = fallback só para debug de uma chamada.
 Nota: `set_workflow_slot` usa o parâmetro **`overrides`** (não "slots") e aceita objetos
 `{address, value}` — o tipo do valor é preservado; `stdout: false` grava (o retorno traz
-`applied` + o caminho gravado); `stdout: true` (padrão) só devolve o JSON. VALIDADO 09/12/2026.
+`applied` + o caminho gravado); `stdout: true` (padrão) só devolve o JSON.
 **Na PRIMEIRA falha real de execução** (status ≠ `completed`), registre no CONHECIMENTO-COMFYUI
 o formato do veredito de `job(action:"error")` — hoje: não observado.
 **Nunca operar no template-fonte da campanha**: antes do primeiro `set_workflow_slot
@@ -156,7 +156,7 @@ Photoshop.
    `_mockups-<marca>\assets\refs\<produto>\` (`ref-principal.png`, `ref-uso.png`,
    `ref-detalhe.png`…). Sem a pasta, o lote não começa. Ângulo/vista faltando NÃO se
    improvisa em t2i: usa as refs mais próximas e o prompt comanda o ângulo/cena.
-2. **Caminhos (ordem de preferência) — testado 09/12/2026 (1 amostra por caminho @4MP, seed única; confiança baixa):**
+2. **Caminhos (ordem de preferência):**
    - **Folha dupla cenário|produto** (h3-edit; `<Picture 1>` = grade 2 células montada localmente
      — PIL, linha fina branca — esquerda a REF DE CENÁRIO do moodboard, direita o produto;
      prompt: "insert the exact product shown in the right panel into the scene of the left
@@ -170,7 +170,7 @@ Photoshop.
    - **Foto única / folha do produto + DNA textual** (h3-edit; `<Picture 1>` = foto do ângulo
      pedido ou grade 2×2 do produto; cena descrita pelo TEXTO a partir da Ficha de DNA): quando
      a ref de cenário não for utilizável (texto/rostos/marcas alheias) ou não houver.
-     Preserva identidade + aplica a cena (134/129 s).
+     Preserva identidade + aplica a cena.
    - **Grafo multi-ref local** (o de 4 e o de 2 imagens; endereços no esqueleto acima): apenas quando a fidelidade fotográfica EXATA à cena importar — com o
      CENÁRIO na `<Picture 1>` e o produto na `<Picture 2>` ele INSERE o produto na cena
      (não reproduz verbatim), MAS herda textos/impressões da foto-fonte do produto (etiquetas,
@@ -217,8 +217,8 @@ Photoshop.
 - Saída do save: `_000`=original, **`_001`=stitch real** (OPOSTO do grafo full-frame!).
 - Limites comprovados: recorte ambíguo (superfície lisa + contexto curto) →
   alucina conteúdo dentro da máscara; máscara pequena → patch borrado/desbotado (roundtrip
-  amacia o tom) e máscara maior NÃO resolve. Nesses casos: mudar de método (seção abaixo /
-  tabela viva).
+  amacia o tom) e máscara maior NÃO resolve. Nesses casos: encerrar pelo desfecho único da
+  seção Correção (entregar sem o elemento de marca + Photoshop).
 
 ## Correção de elemento de marca — DECISÃO POR OBJETIVO
 
@@ -226,7 +226,7 @@ Photoshop.
   emblema em `images.image_1` — o stitch trava posição/tamanho.
 - **REMOVER elemento** (badge/lettering/glyph inventado) → **full-frame no workflow de edição**
   (template edit; slots na seção Ambiente do arquivo vivo), prompt
-  de remoção ("remove ... render the same smooth glossy painted metal... Change ONLY the X
+  de remoção ("remove ... render the same surrounding material and finish... Change ONLY the X
   region") + seed nova, direto — sem tentar inpaint (falha em remoção). No save
   de 3 arquivos: `_000`=original, `_001`=stitch conservador (pode MANTER o defeito),
   **`_002`=re-render completo = resultado correto**.
@@ -235,7 +235,8 @@ Photoshop.
   referência e ignora a instrução de tamanho.
 - **One-shot multi-ref** (várias marcas na mesma imagem): imagem em `images.image_1`
   (`<Picture 1>`) + UMA FOTO REAL POR MARCA em `images.image_2..N`, PLACEMENT EXPLÍCITO por
-  elemento ("the round emblem of <marca 1> centered on the hood front edge exactly as in <Picture 2>"),
+  elemento ("the round emblem of <marca 1> centered exactly where it sits on the real
+  product, as in <Picture 2>"),
   "Change ONLY the badge/logo/emblem regions", "No text or lettering anywhere", seed nova →
   re-ZOOM + diff fora das regiões. Válido para remoção e troca de fundo; não garante tamanho.
 - **DESEFECHO ÚNICO (fecha o ciclo):** se nem o inpaint nem o full-frame resolvem
@@ -267,8 +268,8 @@ Photoshop.
 ### QC de CONJUNTO (todos os cards do post juntos; itens a–c do checklist da direção de arte)
 
 - **a) Continuidade do produto entre cards — TABELA com coluna "acabamento de cada
-  parte-chave por card"**: para cada parte que define o produto (ex.: emblema/logo,
-  textura do material, acabamento do componente de destaque — cromo, sola, rodas),
+  parte-chave por card"**: para cada parte que define o produto NESTA categoria (consulte
+  o arquivo da categoria em `conhecimento\categorias\`),
   uma linha; uma coluna POR CARD + coluna "foto real". Compara CADA card com a foto
   real E os cards ENTRE SI. Divergência entre cards = defeito MODERADO, mesmo com cada
   card isolado ok; corrigir o card divergente.

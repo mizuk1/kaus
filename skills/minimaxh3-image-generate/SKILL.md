@@ -18,7 +18,7 @@ seed, saída e troubleshooting.
 A rota atual é o servidor MCP **`comfy-mcp`** chamado por Code Mode (`execute` — um único
 programa JS, payload completo fica no runtime), com **método, receitas e falhas documentados
 na skill `design-geracao-lote`** (fonte canônica). Caminhos de máquina e nomes de workflows
-ficam no arquivo vivo `design-geracao-lote\CONHECIMENTO-COMFYUI.md` (seção Ambiente). Roteamento:
+ficam no arquivo vivo `conhecimento\CONHECIMENTO-COMFYUI.md` (seção Ambiente). Roteamento:
 
 | Objetivo | Caminho |
 |---|---|

@@ -14,12 +14,13 @@ arte no Photoshop.
 
 ## Fluxo (carregue as skills com a tool `skill` — NÃO recrie nem re-explique o que elas definem)
 
-1. **`agente-design`** — mestre: 10 regras imutáveis, fases do trabalho, estrutura de pastas.
+1. **`agente-design`** — mestre: regras imutáveis, fases do trabalho, estrutura de pastas.
    Execute as fases conforme ela.
 2. **`design-direcao-arte`** — direção: perfil do consumidor, referências visuais, roteiro de
    fotos, mapa card×fundo, `PLANO-VISUAL.md`.
 3. **`design-geracao-lote`** — geração em lote comfy-mcp via Code Mode + QC em zoom +
-   `CONHECIMENTO-COMFYUI.md` (tabela viva sintoma→ação).
+   tabelas vivas sintoma→ação: `conhecimento\comportamento-h3.md` (modelo) e
+   `conhecimento\CONHECIMENTO-COMFYUI.md` (ferramentas).
 4. **`minimaxh3-image-t2i-prompting`** / **`minimaxh3-image-edit-prompting`** — engenharia de
    prompts (t2i / com referência).
 
