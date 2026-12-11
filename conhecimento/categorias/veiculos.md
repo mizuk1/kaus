@@ -27,6 +27,9 @@ press limpa e aceita na geração.
 - **Placa em branco:** "empty blank white license plate" + carroceria "completely plain
   smooth, no lettering, no badges". · 09/12/2026 · confirmado (3 campanhas: Nov2026,
   Dez2026, Lancamento-X1-Dez2026).
+- **Medição de coordenadas para parches/máscaras:** folha de contato com GRADE de pixels
+  rotulada (crop ampliado + labels a cada 20 px) em vez de estimar a olho — resolveu placas
+  e faixa azul "D" da placa UE na primeira tentativa após 2 erros de estimativa. · 10/12/2026 · 1 amostra.
 
 ## Falhas conhecidas e ação
 
@@ -34,11 +37,23 @@ press limpa e aceita na geração.
   basta. Ação validada (geral): "screens off / dark blank screens" + gradiente abstrato —
   ver `..\comportamento-h3.md` (Texto, glifos e microdetalhes). Na categoria, aplicar a TODAS
   as telas visíveis do interior (multimídia, cluster, painel). · 09/12/2026 · 1 amostra.
+- **Interior de imprensa com glitch/duplicatas no topo (telas + recolagem):** fill escuro
+  virou RETÂNGULO literal no output e o paste de banda DUPLICOU adereços (turbinas). Ação
+  validada: CROP da faixa superior (excluir telas e duplicatas de uma vez) e subir o recorte
+  — output sem telas = zero risco de glifo. · 10/12/2026 · 1 amostra (GLA painel, POST-01 Nov2026).
 - **Placa/texto da ref de cenário herdado pelo resultado:** foto de imprensa/rua com placa
   legível → cobrir ANTES de subir. Técnica validada para foto com placa EU (faixa azul):
   expandir a faixa ~5,6× a altura dela e preencher com a cor do anel da placa; conferir
   visual antes de subir. · 09/12/2026 · 1 amostra — evidência: placa coberta em folha de
   press, resultado sem placa herdada.
+- **Logo na parede da ref de loja (fotos de estoque):** cobrir com parede vizinha E
+  DESSATURAR o remendo — a lataria branca/brilhante reflete o entorno e um remendo
+  colorido tinge os reflexos do carro. · 09/12/2026 · 1 amostra — evidência: ghost
+  rosado do remendo no POST-05, eliminado com dessaturação antes de gerar.
+- **Lettering do lojista (placa dos anúncios, badge no carro, adesivo no vidro):**
+  cobrir/parchear ANTES de subir (flat fill com a cor do anel) — a placa com texto do
+  lojista é herdada como lettering no resultado. · 09/12/2026 · 1 amostra
+  (Q3 do estoque B3, POST-05 Dez2026 — 5 placas + 2 badges + 1 vidro parcheados, 0 herdados).
 
 ## Checklist de QC específico
 
